@@ -1,10 +1,6 @@
-Welcome to the darkroom wiki!
-About
-Dark Room is an experimental
+Dark Room
 
-Updates:
-***
-
+__to be updated__
 
 I am using AFrame and React for Development.
 
